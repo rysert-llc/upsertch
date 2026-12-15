@@ -173,13 +173,12 @@ Report both results and the expiry time, then clean up.
 
 ---
 
-## Need More Time or Production Deployment?
+## Need More Time?
 
 | Edition | Duration | CPU Limit | How to Get |
 | :--- | :--- | :--- | :--- |
 | **Instant Trial** *(this repo)* | **72 hours** | Up to 8 logical CPUs | Run `scripts/try-upsertch.py` (no email) |
 | **Developer Edition** | **90 days** *(free renewal)* | Up to 16 logical CPUs | [rysert.com/download](https://rysert.com/download/) |
-| **Production (Cloud AMI)** | Commercial | Uncapped instance cores | [rysert.com](https://rysert.com/) · AWS Marketplace |
 
 After a trial or Developer license expires, you can still **read and export** all existing data (`SELECT ... INTO OUTFILE`).
 
