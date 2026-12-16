@@ -1,0 +1,56 @@
+UpsertCH™
+Copyright 2026 Rysert LLC
+
+UpsertCH™ is built upon open-source software licensed under the Apache License,
+Version 2.0, with proprietary C++ storage engine extensions (the UpsertCH and
+MemCache table engines) and packaging modifications by Rysert LLC.
+
+================================================================================
+ClickHouse
+================================================================================
+
+Copyright 2016-2026 ClickHouse, Inc.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+    https://github.com/ClickHouse/ClickHouse/blob/master/LICENSE
+
+Modifications by Rysert LLC:
+Added the UpsertCH and MemCache storage engines, offline evaluation license
+verification, and Linux distribution packaging.
+
+================================================================================
+Apache Doris
+================================================================================
+
+Apache Doris
+Copyright 2018-2026 The Apache Software Foundation
+
+This product includes software developed at
+The Apache Software Foundation (http://www.apache.org/).
+
+Based on source code originally developed by
+Baidu (http://www.baidu.com/).
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+    https://github.com/apache/doris/blob/master/LICENSE.txt
+
+Upstream NOTICE: https://github.com/apache/doris/blob/master/NOTICE.txt
+
+================================================================================
+Trademarks
+================================================================================
+
+UpsertCH™ and Rysert™ are trademarks of Rysert LLC.
+ClickHouse® is a registered trademark of ClickHouse, Inc.
+Apache® and Apache Doris® are registered trademarks or trademarks of the
+Apache Software Foundation in the United States and/or other countries.
+Rysert LLC is not affiliated with, sponsored by, or endorsed by ClickHouse, Inc.
+or the Apache Software Foundation.
